@@ -1,5 +1,3 @@
-Welcome to the dojo_rules wiki!
-
 This is my kill list.
 
 All members should read the rules.
