@@ -1,3 +1,1 @@
-All members should read the rules:
-
-[kill list](https://github.com/deadlyvipers).
+[![Build Status](https://secure.travis-ci.org/rails/arel.svg?branch=master)](http://travis-ci.org/rails/arel)
